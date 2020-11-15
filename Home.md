@@ -1,9 +1,13 @@
-This is a repository for my projects in the Robotics Laboratory of IFBA - Campus Simões Filho.
+This is a repository for my projects in the Robotics Laboratory of IFBA - Campus Simões Filho. Most things are in Portuguese
 
-# Totem
+# Qtotem
 
 An interface written in Python and Qml for an automated screening totem for hospitals. In order to speed up patient care
 
-<img>
+Screen shot of a QTotem question
 
-<img>
+![Screen shot of a QTotem question](https://raw.githubusercontent.com/silash35/labrob/master/midia/qtotem.webp)
+
+Photo of the QTotem web interface
+
+![Photo of the QTotem web interface](https://raw.githubusercontent.com/silash35/labrob/master/midia/qtotemWeb.png)
