@@ -6,8 +6,8 @@ An interface written in Python and Qml for an automated screening totem for hosp
 
 Screen shot of a QTotem question
 
-![Screen shot of a QTotem question](https://raw.githubusercontent.com/silash35/labrob/master/midia/qtotem.webp)
+![Screen shot of a QTotem question](https://raw.githubusercontent.com/silash35/labrob/master/qTotem/images/qtotem.webp)
 
 Photo of the QTotem web interface
 
-![Photo of the QTotem web interface](https://raw.githubusercontent.com/silash35/labrob/master/midia/qtotemWeb.png)
+![Photo of the QTotem web interface](https://raw.githubusercontent.com/silash35/labrob/master/qTotem/images/qtotemWeb.png)
